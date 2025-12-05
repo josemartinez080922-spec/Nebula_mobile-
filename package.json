@@ -1,0 +1,19 @@
+{
+  "name": "nebula-ai-platform",
+  "version": "1.0.0",
+  "description": "Plataforma AI mobile e web inspirada na Manus com sistema de créditos",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run web\"",
+    "backend": "cd backend && npm run dev",
+    "web": "cd web && npm run dev",
+    "mobile": "cd mobile && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../web && npm install && cd ../mobile && npm install"
+  },
+  "keywords": ["ai", "mobile", "react-native", "nodejs", "manus"],
+  "author": "Nebula AI",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,5 @@
+🚀 Servidor Nebula AI rodando na porta 12001
+📱 Ambiente: development
+🌐 Health check: http://localhost:12001/api/health
+🔗 CORS habilitado para: http://localhost:3000
+👤 Usuário demo criado: demo@nebula.ai / demo123
