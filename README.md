@@ -40,9 +40,9 @@ O Nebula AI é um assistente inteligente que funciona como um agente, capaz de e
 - ✅ Build de produção integrado ao backend
 
 ### Acesso
-- **Frontend**: Porta 12002 (servidor estático)
-- **Backend API**: Porta 12001
-- **URL**: http://localhost:12002
+- **Frontend**: Porta 3000 (servidor estático)
+- **Backend API**: Porta 5000
+- **URL**: http://localhost:3000
 
 ## 🔧 Backend
 
@@ -134,23 +134,42 @@ Nebula_mobile-/
 
 ## 🚀 Como Executar
 
-### 1. Backend
+### Instalação Rápida (Recomendado)
+```bash
+# Clone o repositório
+git clone https://github.com/josemartinez080922-spec/Nebula_mobile-.git
+cd Nebula_mobile-
+
+# Instale todas as dependências
+npm run install-all
+
+# Inicie backend + web
+npm start
+```
+
+**Acesse:** http://localhost:3000
+
+### Instalação Manual
+
+#### 1. Backend
 ```bash
 cd backend
 npm install
 npm start
-# Servidor rodando na porta 12001
+# Servidor rodando na porta 5000
 ```
 
-### 2. Versão Web
+#### 2. Versão Web
 ```bash
-# Build já está pronto em web/dist/
-# Servidor estático já configurado
-node simple-server.js
-# Acesse: http://localhost:12002
+cd web
+npm install
+npm run build
+cd ..
+node start-web.js
+# Acesse: http://localhost:3000
 ```
 
-### 3. App Mobile
+#### 3. App Mobile
 ```bash
 cd mobile
 npm install
@@ -161,6 +180,8 @@ npx react-native run-android
 # iOS
 npx react-native run-ios
 ```
+
+> 📋 **Veja o arquivo [INSTALL.md](./INSTALL.md) para instruções detalhadas**
 
 ## 🔐 Autenticação
 
